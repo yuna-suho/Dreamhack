@@ -1,0 +1,215 @@
+- Dream Beginners
+	1. Introduction to Dreamhack
+	2. Computer Science Basics
+	3. Environment Setup for Linux
+	4. A Quick Look at Linux Usage
+	5. Introduction to Dreamhack's Main Learning Categories
+	6. Hacker's Life Hacks
+	7. Reverse Engineering Essentials
+
+- Security Awareness Training
+	1. About Information Security
+	2. Social Engineering
+	3. Malware and Ransomware
+	4. Account Security and Authentication
+	5. AI and LLM Security
+	6. Data Security
+	7. Physical Security
+
+- Linux 101
+	1. Environment Setup for Linux
+	2. A Quick Look at Linux Usage
+	3. Linux Shell
+	4. Linux Files and Directories
+	5. Linux Process Creation and Management
+	6. Linux Environment Variables
+	7. Linux File Descriptors
+	8. Linux Users and Groups
+
+- Linux 201
+	1. APT Package Management
+	2. Linux Network Management
+	3. Vim
+	4. Linux Firewall
+
+- Building a Web Service
+	1. Web Essentials
+	2. Cookie & Session
+	3. Learning How to Create Web Pages with HTML
+	4. Learning How to Code a Web Server with Flask
+	5. Building a Bulletin Board Web Service Using HTML And Flask
+
+- Assembly Language
+	1. Computer Science Basics
+	2. Computer Architecture Basics
+	3. Linux Memory Layout
+	4. GDB
+	5. NASM
+	6. x86 Assembly
+	7. Calling Convention
+	8. Assembly Training
+
+- Web Hacking Basics
+	1. Cross-Site Scripting (XSS)
+	2. Cross-Site Request Forgery (CSRF)
+	3. Server-Side Request Forgery (SSRF)
+	4. Access Control
+	5. Command Injection - Web Servers
+	6. File Vulnerability - Web Servers
+	7. SQL Injection
+	8. NoSQL Injection
+
+- Web Hacking Basics - Deep Dive
+	1. XSS Filtering Bypass
+	2. Content Security Policy (CSP)
+	3. CSRF/CORS Bypass
+	4. Command Injection Advanced - Web Servers
+	5. File Vulnerability Advanced - Web Servers
+	6. SQL Injection Advanced
+	7. SQL Injection Advanced - Fingerprinting
+	8. NoSQL Injection Advanced
+
+- Web Hacking Advanced
+	1. Client-Side Template Injection (CSTI)
+	2. XS-Search
+	3. CSS Injection
+	4. DOM Vulnerability
+	5. Relative Path Overwrite (RPO)
+	6. Web Cache Techniques
+	7. Access Control Advanced
+	8. GraphQL Injection
+
+- Black-Box Penetration Testing with PTES
+	1. Red Team
+	2. Penetration Testing Process
+	3. DreamCommunity Penetration Testing: Intelligence Gathering & Threat Modeling
+	4. DreamCommunity Penetration Testing: Vulnerability Analysis & Exploitation
+	5. DreamCommunity Penetration Testing: Post Exploitation
+
+- Web Hacking in the Wild
+	1. Web Bug Bounty
+
+- Reverse Engineering
+	1. Computer Architecture Basics
+	2. Linux Memory Layout
+	3. Windows Memory Layout
+	4. x86 Assembly
+	5. Binary & Analysis
+	6. IDA
+	7. GDB
+	8. WinDbg
+	9. Basic Exercises for Reverse Engineering
+	10. SMT Solvers
+
+- How to Use Ghidra
+	1. Ghidra Installation
+	2. Ghidra - How to Use Code Browser
+	3. Ghidra - Binary Patch
+	4. Ghidra - Debugger
+	5. Ghidra - Scripting
+	6. Ghidra - Reverse Engineering Collaboration
+	7. Ghidra - Binary Diffing
+	8. Ghidra - Symbolic Execution
+
+- Anti-Reversing
+	1. Anti-Debugging
+	2. Basic Obfuscation
+
+- Game Hacking
+	1. Introduction to Game Hacking
+	2. Memory Scanning and Editing
+	3. Game Reversing
+
+- Cryptography
+	1. pwntools Basics
+	2. Classical and Modern Cryptography
+	3. Math for Cryptography
+	4. Block Ciphers
+	5. Public-key Cryptography and Key Exchange Algorithms
+	6. Hash Functions and Digital Signatures
+	7. Elliptic Curves
+	8. Elliptic Curve Cryptography
+
+- Mathematics for Cryptography
+	1. Theory of Computation
+
+- Post-Quantum Cryptography
+	1. Introduction to PQC
+	2. Lattices
+	3. Lattice-Based Cryptography - LWE
+
+- Zero-Knowledge Proofs
+	1. Introduction to Zero-Knowledge Proofs
+	2. Σ-Protocols & Fiat-Shamir Transform
+
+- System Hacking Basics
+	1. pwntools Basics
+	2. Path Traversal - C Language
+	3. Command Injection - C Language
+	4. Type Error - C Language
+	5. Shellcode
+	6. Out-of-Bounds (OOB)
+	7. Stack Buffer Overflow
+	8. Stack Canary
+	9. NX & Return to Library
+	10. ROP Basics
+	11. ASLR and PIE: Address Leaks and Calculations
+	12. GOT Overwrite
+	13. RELRO
+
+- System Hacking - Linux Advanced
+	1. SECCOMP
+	2. Format String Bug
+	3. Master Canary
+	4. Use-After-Free (UAF)
+	5. Double Free Bug
+	6. Safe Linking (glibc 2.32+)
+	7. Fastbin Duplication (glibc ≤ 2.42)
+	8. _rtld_global
+	9. _IO_FILE
+	10. Sigreturn-Oriented Programming (SROP)
+	11. __environ
+
+- System Hacking - glibc 2.31+
+	1. libc GOT Overwrite (glibc ≤ 2.38)
+	2. Tcache Stashing Unlink (TSU) (glibc 2.26+)
+	3. __exit_funcs Overwrite (glibc 2.23+)
+	4. tls_dtor_list Overwrite (glibc 2.23+)
+	5. File Stream Oriented Programming (FSOP) (glibc 2.23+)
+
+- V8 Exploitation
+	1. Building and Debugging V8
+	2. V8 Object Structure
+	3. V8 Heap Structure
+	4. V8 Optimization
+	5. V8 Exploit Technique
+	6. V8 Exploit Practice - CVE-2020-6507
+
+- Linux Kernel Hacking Basics
+	1. Linux Kernel and Environment Setup
+	2. Linux Kernel Mitigations
+	3. Types of Vulnerabilities in Linux Kernel
+	4. Linux Kernel Exploit Techniques
+	5. Linux Kernel Exercise: CVE-2022-34918
+
+- Linux Kernel Hacking Advanced
+	1. Linux Kernel Attack Surfaces
+	2. Linux Kernel - Information Leak
+	3. Linux Kernel Memory Allocator
+	4. Linux Kernel - LPE via AAW
+	5. Linux Kernel - Cross-Cache
+
+- Windows System Hacking
+	1. Environment Setup for Windows System Hacking
+	2. WinDbg
+	3. Windows PE File Structure and Mitigations
+	4. Windows Shellcoding
+	5. Windows ROP
+	6. Windows SEH
+	7. Windows CFG
+	8. Windows Module Exploit
+	9. Windows NT Heap
+
+- LLM
+	1. LLM & Prompt Engineering
+	2. Efficient Use of LLMs
