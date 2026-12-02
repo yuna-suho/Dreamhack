@@ -1,0 +1,142 @@
+- Default Tools
+    https://www.kali.org/get-kali/#kali-virtual-machines
+    https://github.com/xiv3r/Burp
+        https://download.oracle.com/java/21/archive/jdk-21_windows-x64_bin.exe 
+        https://javadl.oracle.com/webapps/download/AutoDL?BundleId=247947_0ae14417abb444ebb02b9815e2103550
+        https://portswigger.net/burp/releases/download?product=pro&type=Jar 
+        https://github.com/xiv3r/Burp/blob/Blck/loader.jar
+    https://github.com/go-gitea/gitea
+    https://github.com/thomiceli/opengist
+    https://www.wireshark.org/download/win64/
+    https://eternallybored.org/misc/wget/
+    https://github.com/GaIsBAX/Webhix
+    https://github.com/kgretzky/evilginx2
+
+- CheatSheet
+    https://github.com/HackTricks-wiki/hacktricks
+    https://portswigger.net/web-security/cross-site-scripting/cheat-sheet
+
+- Python Modules
+    pip    // python -m pip install --no-index --find-links=. --upgrade pip
+    beautifulsoup4
+    pwntools
+    pycryptodome
+    pycryptodomex
+    tqdm
+    Selenium
+    passagemath-standard
+    fastecdsa
+    z3-solver
+    flask
+    flask_mysqldb
+    pymysql
+    dotenv
+    playwright
+    cryptography
+    pyjwt
+    ----------------------------
+    // https://www.python.org/ftp/python/3.9.8/python-3.9.8-amd64.exe
+    // https://www.python.org/ftp/python/3.9.8/python-3.9.8.exe
+    wpwn
+    pykd
+
+- Dream Beginners
+    https://ubuntu.com/download/server
+        https://ubuntu.com/download/server/thank-you?version=24.04.2&architecture=amd64&lts=true
+    https://www.virtualbox.org/wiki/Downloads
+    https://ubuntu.com/download/desktop
+        https://ubuntu.com/download/desktop/thank-you?version=24.04.2&architecture=amd64&lts=true
+    https://code.visualstudio.com/download
+        https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
+        https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
+        https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
+    https://github.com/wagoodman/dive
+    https://github.com/gchq/CyberChef
+    https://regexper.com/
+        https://gitlab.com/javallone/regexper-static    // Need to Install with node_modules
+    https://mh-nexus.de/en/downloads.php?product=HxD20    // HxD
+    https://github.com/NationalSecurityAgency/ghidra/releases    // Ghidra
+    https://adoptium.net/temurin/releases    // JDK
+
+- Building a Web Service
+    https://sqlitebrowser.org/dl    // SQLite Browser
+
+- Assembly Language
+    https://github.com/hugsy/gef
+    https://github.com/longld/peda
+    https://github.com/scwuaptx/Pwngdb
+    https://github.com/pwndbg/pwndbg
+    https://www.nasm.us/
+
+- Web Hacking Basics - Deep Dive
+    https://github.com/aemkei/jsfuck
+    https://github.com/swisskyrepo
+        https://github.com/swisskyrepo/PayloadsAllTheThings
+        https://github.com/swisskyrepo/InternalAllTheThings
+
+- Web Hacking Advanced
+    https://github.com/cure53/HTTPLeaks/blob/main/leak.html#L266
+
+- Black-Box Penetration Testing with PTES
+    https://github.com/trufflesecurity/trufflehog
+    https://github.com/michenriksen/aquatone
+    https://www.wappalyzer.com/
+    https://github.com/projectdiscovery/subfinder
+    https://nmap.org/download.html
+    https://github.com/projectdiscovery/nuclei
+    https://github.com/sqlmapproject/sqlmap
+    https://github.com/hahwul/dalfox
+    https://github.com/NationalSecurityAgency/ghidra
+    https://hex-rays.com/ida-free
+    https://github.com/frida/frida
+    https://github.com/peass-ng/PEASS-ng
+    https://www.wappalyzer.com/
+    https://github.com/OJ/gobuster
+    https://github.com/ffuf/ffuf
+    https://github.com/danielmiessler/SecLists
+    https://github.com/psypanda/hashID
+    https://github.com/hashcat/hashcat
+    https://github.com/SonarSource/sonarqube
+    https://ngrok.com/
+        https://github.com/kernelshard/expose
+
+- Cryptography
+    https://www.sagemath.org/
+        https://github.com/sagemath/sage-windows-cygwin
+
+- Reverse Engineering
+    https://web.archive.org/web/20240324104540/https://out7.hex-rays.com/files/idafree84_windows.exe
+    https://web.archive.org/web/20240324104540/https://out7.hex-rays.com/files/idafree84_linux.run
+    https://github.com/Z3Prover
+    https://github.com/verus-lang/verus
+
+- System Hacking Basics
+    https://github.com/7feilee/shellcode
+    https://github.com/david942j/one_gadget
+
+- Windows System Hacking
+    https://www.python.org/ftp/python/3.9.8/python-3.9.8-amd64.exe
+    https://www.python.org/ftp/python/3.9.8/python-3.9.8.exe
+    https://github.com/Wenzel/checksec.py/releases
+    https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger
+    https://github.com/ivellioscolin/pykd-ext/releases/tag/pykd_ext_2.0.0.25
+    https://github.com/qwerty-theori/qwef
+    https://github.com/jasonwhite/ducible
+    http://wjradburn.com/software/PEview.zip
+    https://github.com/0vercl0k/rp
+    https://github.com/leesh3288/WinPwn
+    
+- Digital Forensics Basics
+    https://www.autopsy.com/download/
+    https://github.com/Ge0rg3/StegOnline
+        https://github.com/Giotino/stegsolve
+    https://www.audacityteam.org/
+    https://www.exterro.com/digital-forensics-software/ftk-imager
+        https://ftkcore.com/download
+    https://github.com/microsoft/terminal    // Windows Terminal
+    https://github.com/Velocidex/WinPmem
+    https://hashcalc.en.download.it/
+    https://www.voidtools.com/downloads/    // Everything
+    https://github.com/chr0n1k/AL2021/blob/main/DumpIt-Comae-Toolkit-v20230117.zip    // Comae-Toolkit-v20230117
+    https://github.com/volatilityfoundation/volatility
+    https://www.digital-detective.net/dcode/
