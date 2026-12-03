@@ -213,3 +213,11 @@
 - LLM
     1. LLM & Prompt Engineering
     2. Efficient Use of LLMs
+
+- Secure Coding - React
+    1. React and TypeScript
+    2. Secure Coding - React: Handling Unsafe User Input
+    3. Secure Coding - React: CSP
+    4. Secure Coding - React: Code Obfuscation and Optimization
+    5. Secure Coding - React: Exposure of Sensitive Information
+    6. Secure Coding - React: Dependency Auditing
