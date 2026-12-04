@@ -214,6 +214,23 @@
     1. LLM & Prompt Engineering
     2. Efficient Use of LLMs
 
+- Smart Contract Security
+    1. Linux Environment Variables
+    2. Smart Contract Basics
+    3. Solidity: Numeric Errors
+    4. Solidity: Sender
+    5. Solidity: Storage
+    6. Solidity: Fallback
+    7. Solidity: Reentrancy
+    8. Solidity: Proxy Contracts
+
+- DeFi Security
+    1. Uniswap V1
+    2. Uniswap V2
+    3. Uniswap V3 - Structure and Liquidity Model
+    4. Uniswap V3 - Swap/Oracle and Security
+    5. Uniswap V4
+
 - Secure Coding - React
     1. React and TypeScript
     2. Secure Coding - React: Handling Unsafe User Input
@@ -221,3 +238,16 @@
     4. Secure Coding - React: Code Obfuscation and Optimization
     5. Secure Coding - React: Exposure of Sensitive Information
     6. Secure Coding - React: Dependency Auditing
+
+- Secure Coding - C
+    1. C Language Patching Tutorial
+    2. Secure Coding - C: Integer
+    3. Secure Coding - C: Declaration & Initialization
+    4. Secure Coding - C: Floating Point
+    5. Secure Coding - C: Expression
+    6. Secure Coding - C: Array
+    7. Secure Coding - C: String
+    8. Secure Coding - C: Memory Management
+    9. Secure Coding - C: IO (Input/Output)
+    10. Secure Coding - C: Concurrency
+    11. Secure Coding - C: Miscellaneous
