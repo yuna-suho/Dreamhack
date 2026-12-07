@@ -231,6 +231,21 @@
     4. Uniswap V3 - Swap/Oracle and Security
     5. Uniswap V4
 
+- Cloud Security Basics
+    1. Cloud Security Introduction
+
+- Azure Security
+    1. Azure Security Settings
+
+- AWS Security
+    1. AWS Security Settings
+
+- GCP Security
+    1. GCP Security Settings
+
+- Kubernetes Security Audit of DreamBank
+    1. Kubernetes Security Audit of DreamBank
+
 - Secure Coding - React
     1. React and TypeScript
     2. Secure Coding - React: Handling Unsafe User Input
